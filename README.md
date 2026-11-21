@@ -7,10 +7,9 @@
 - Master's student in **Quantitative Biology & Bioinformatics (MSQBB)** @ Carnegie Mellon
 
 ### Tools
--  Computational & ML Frameworks: Python, R, Bash, Git/GitHub, HPC (SLURM, Bridges-2), PyTorch, scikit-learn,
+-  Computational & ML Frameworks: Python, R, Bash, Git/GitHub, HPC (SLURM), PyTorch, scikit-learn,
 Graph Neural Networks
-- Modelling: Dynamical systems modelling (ODEs, stability and bifurcation analysis), in silico perturbation
-modelling, model fitting
+- Modelling: Dynamical systems modelling, in silico perturbation modelling, model fitting
 - Genomics & Transcriptomics: scRNA-seq analysis, BEDTools, Enrichr, g:Profiler, GSEA, Reactome, KEGG
 - Network Biology: OmniPath, SIGNOR, STRING, CMap, ChEMBL, DGIdb, IPA, Cytoscape, community detection algorithms
 
