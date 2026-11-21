@@ -7,9 +7,12 @@
 - Master's student in **Quantitative Biology & Bioinformatics (MSQBB)** @ Carnegie Mellon
 
 ### Tools
-- Programming: Python, R, MATLAB, Bash
-- Machine Learning: PyTorch, scikit-learn, GNN, XGBoost, kNN, PCA
-- Bioinformatics: CMAP, BEDTools, BioPython, BLAST, g:Profiler, Enrichr, IPA, STRING, Cytoscape
+-  Computational & ML Frameworks: Python, R, Bash, Git/GitHub, HPC (SLURM, Bridges-2), PyTorch, scikit-learn,
+Graph Neural Networks
+- Modelling: Dynamical systems modelling (ODEs, stability and bifurcation analysis), in silico perturbation
+modelling, model fitting
+- Genomics & Transcriptomics: scRNA-seq analysis, BEDTools, Enrichr, g:Profiler, GSEA, Reactome, KEGG
+- Network Biology: OmniPath, SIGNOR, STRING, CMap, ChEMBL, DGIdb, IPA, Cytoscape, community detection algorithms
 
 
 Check out more at mrunmayeewankhede.com 😁!
