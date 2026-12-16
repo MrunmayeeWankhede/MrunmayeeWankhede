@@ -2,8 +2,7 @@
 
 <img width="300" height="280" alt="image" src="https://github.com/user-attachments/assets/ca3ca6ad-c2d5-4b1a-9111-9fedad383fc8" />
 
-### Currently
-- Bioinformatics @ CMU
+### Bioinformatics @ CMU
 
 ### Tools
 -  Computational & ML Frameworks: Python, R, Bash, Git/GitHub, HPC (SLURM), PyTorch, scikit-learn,
